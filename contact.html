@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1740">
+<title>Contact us | Kaaval Jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+<header class="site-header" id="app-header"></header>
+<div class="container flash-wrap" id="flash" aria-live="polite"></div>
+<main>
+
+<section class="page-head"><div class="container"><h1>Contact us</h1><p>Hiring for your company or need help with your career? Send us a message and we will reply within one working day.</p></div></section>
+<section class="section"><div class="container contact-grid">
+  <div class="contact-info"><h2 class="section-title">Reach us directly</h2>
+    <dl>
+      <div><dt>Email</dt><dd><a href="mailto:hello@kaavaljobs.com">hello@kaavaljobs.com</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+910000000000">+91 00000 00000</a></dd></div>
+      <div><dt>Office</dt><dd>Your office address, Chennai, Tamil Nadu</dd></div>
+      <div><dt>Hours</dt><dd>Monday to Saturday, 9:30 am to 6:00 pm</dd></div>
+    </dl></div>
+  <div class="contact-card">
+    <form id="contact-form">
+      <div class="grid2">
+        <label class="field"><span>Your name</span><input name="name" required autocomplete="name"></label>
+        <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
+        <label class="field"><span>Mobile <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label class="field"><span>I am</span><select name="topic"><option value="seek">Looking for a job</option><option value="hire">A company that is hiring</option><option value="other">Something else</option></select></label>
+        <label class="field hire-only"><span>Company name</span><input name="company"></label><label class="field hire-only"><span>Role you are hiring for</span><input name="role"></label><label class="field full"><span>How can we help?</span><textarea name="message" rows="5" required minlength="10"></textarea></label>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Send message</button>
+    </form>
+    <div class="contact-done hidden" id="contact-done" role="status"><h2>Message sent</h2><p class="muted">Thanks. A consultant will reply by email within one working day.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer" id="app-footer"></footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

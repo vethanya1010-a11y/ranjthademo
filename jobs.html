@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2547E8">
+<title>Browse jobs | Kaaval Jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="jobs">
+<header class="site-header" id="app-header"></header>
+<div class="container flash-wrap" id="flash" aria-live="polite"></div>
+<main>
+
+<form id="jobs-form" method="get" action="jobs.html"></form>
+<section class="page-head"><div class="container"><h1>Browse jobs</h1>
+  <div class="searchbar slim">
+    <label><input name="q" form="jobs-form" placeholder="Job title, skill or company" aria-label="Search"></label>
+    <label><input name="location" form="jobs-form" placeholder="Location" aria-label="Location"></label>
+    <button class="btn btn-accent" type="submit" form="jobs-form">Search</button>
+  </div></div></section>
+<section class="section tight"><div class="container jobs-layout">
+  <aside class="filters">
+    <div class="filter-head"><h2>Filters</h2><span><a href="jobs.html">Clear all</a> <button type="button" class="filter-close">Close</button></span></div>
+    <fieldset><legend>Job type</legend><div id="f-type"></div></fieldset>
+    <fieldset><legend>Experience</legend><div id="f-exp"></div></fieldset>
+    <fieldset><legend>Category</legend><select name="category" id="f-cat" form="jobs-form"></select></fieldset>
+    <button class="btn btn-primary btn-block" type="submit" form="jobs-form">Show results</button>
+  </aside>
+  <div><div class="toolbar"><p class="result-count" id="count">Loading jobs...</p><span id="sort-slot"></span><button type="button" class="btn btn-ghost btn-sm filter-btn" id="open-filters">Filters</button></div><div class="job-list" id="results"></div><nav class="pager" id="pager" aria-label="Pages"></nav></div>
+</div></section>
+</main>
+<footer class="site-footer" id="app-footer"></footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

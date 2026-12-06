@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2547E8">
+<title>ATS resume check | Kaaval Jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="check" data-role="student">
+<header class="site-header" id="app-header"></header>
+<div class="container flash-wrap" id="flash" aria-live="polite"></div>
+<main>
+
+<section class="page-head"><div class="container"><h1>ATS resume check</h1><p>Companies filter resumes with software before a person reads them. See what it finds in yours, and what is missing for a job.</p></div></section>
+<section class="section tight"><div class="container check-grid">
+  <form class="panel" id="check-form" novalidate>
+    <label class="field"><span>Check against a job <small>(optional)</small></span><select id="c-job"><option value="">Loading jobs...</option></select></label>
+    <div class="seg" role="radiogroup" aria-label="Resume source">
+      <label><input type="radio" name="src" value="saved" id="src-saved"><span><strong>My saved resume</strong><small id="saved-hint">Checking...</small></span></label>
+      <label><input type="radio" name="src" value="upload" id="src-upload"><span><strong>Upload a file</strong><small>PDF or DOCX, read in your browser</small></span></label>
+      <label><input type="radio" name="src" value="paste"><span><strong>Paste text</strong><small>Copy everything from your resume</small></span></label>
+    </div>
+    <div id="box-upload" class="hidden"><label class="dropzone"><input type="file" id="c-file" accept=".pdf,.docx"><strong id="c-file-name">Choose a file</strong><small>Up to 2 MB. Not saved to your profile.</small></label></div>
+    <div id="box-paste" class="hidden"><label class="field"><textarea id="c-text" rows="8" placeholder="Paste your resume text here"></textarea></label></div>
+    <button class="btn btn-primary btn-block" type="submit">Check my resume</button>
+  </form>
+  <div id="result"><div class="empty-box"><h3>Your results appear here</h3><p>Pick a job and a resume source, then run the check.</p></div></div>
+</div></section>
+</main>
+<footer class="site-footer" id="app-footer"></footer>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

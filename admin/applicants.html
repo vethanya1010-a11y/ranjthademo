@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2547E8">
+<title>Applicants | Kaaval Jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="applicants" data-role="admin">
+<header class="site-header" id="app-header"></header>
+<div class="container flash-wrap" id="flash" aria-live="polite"></div>
+<main>
+
+<section class="page-head"><div class="container head-row"><h1 id="title">Applicants</h1><a class="btn btn-ghost hidden" id="show-all" href="applicants.html">Show all</a></div></section>
+<section class="section tight"><div class="container">
+  <div class="filter-bar"><div class="pills" id="f-status" role="group" aria-label="Filter by status"><button class="pill on" data-s="">All</button><button class="pill" data-s="applied">Applied</button><button class="pill" data-s="shortlisted">Shortlisted</button><button class="pill" data-s="hired">Hired</button><button class="pill" data-s="rejected">Not selected</button></div>
+    <select id="f-min" aria-label="Minimum ATS match"><option value="0">Any match</option><option value="30">30% and above</option><option value="50">50% and above</option><option value="75">75% and above</option></select></div>
+  <p class="result-count" id="count" style="margin-bottom:1rem"></p>
+  <div id="list"><div class="skeleton"></div></div></div></section>
+</main>
+<footer class="site-footer" id="app-footer"></footer>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

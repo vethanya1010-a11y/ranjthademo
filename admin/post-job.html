@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2547E8">
+<title>Post a job | Kaaval Jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="postjob" data-role="admin">
+<header class="site-header" id="app-header"></header>
+<div class="container flash-wrap" id="flash" aria-live="polite"></div>
+<main>
+
+<section class="page-head"><div class="container"><h1 id="title">Post a job</h1></div></section>
+<section class="section tight"><div class="container narrow">
+  <form class="panel" id="job-form" novalidate>
+    <div class="grid2">
+      <label class="field full"><span>Job title</span><input name="title" required placeholder="e.g. Junior PHP Developer"></label>
+      <label class="field"><span>Company</span><input name="company" required></label>
+      <label class="field"><span>Location</span><input name="location" required placeholder="City or Remote"></label>
+      <label class="field"><span>Job type</span><select name="job_type"></select></label>
+      <label class="field"><span>Category</span><select name="category"></select></label>
+      <label class="field"><span>Experience</span><select name="experience"></select></label>
+      <label class="field"><span>Salary <small>(optional)</small></span><input name="salary" placeholder="e.g. 3 - 4.5 LPA"></label>
+      <label class="field"><span>Openings</span><input type="number" min="1" name="openings" value="1"></label>
+      <label class="field full"><span>Skills <small>(separate with commas, used to rank applicants by ATS match)</small></span><input name="skills" placeholder="PHP, MySQL, JavaScript"></label>
+      <label class="field full"><span>Job description</span><textarea name="description" rows="9" required placeholder="Responsibilities, who can apply, selection process..."></textarea></label>
+    </div>
+    <div class="form-actions"><button class="btn btn-primary" type="submit" name="submit_btn">Publish job</button><a class="btn btn-ghost" href="jobs.html">Cancel</a></div>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer" id="app-footer"></footer>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

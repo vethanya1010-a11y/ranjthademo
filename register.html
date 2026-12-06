@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2547E8">
+<title>Create your account | Kaaval Jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="register" data-guest="1">
+<header class="site-header" id="app-header"></header>
+<div class="container flash-wrap" id="flash" aria-live="polite"></div>
+<main>
+
+<section class="auth"><div class="container auth-grid">
+  <aside class="auth-side"><h1>One profile.<br>Every opening.</h1><p>Register once, upload your resume, and apply to jobs in a single click.</p>
+    <ul class="tick-list"><li>Apply with your saved profile and resume</li><li>Track every application status in one place</li><li>Jobs and internships for freshers</li></ul></aside>
+  <div class="auth-card"><h2>Create student account</h2>
+    <form id="reg-form" novalidate>
+      <label class="field"><span>Full name</span><input name="name" required autocomplete="name"></label>
+      <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
+      <label class="field"><span>Mobile number <small>(optional)</small></span><input name="phone" inputmode="tel" autocomplete="tel"></label>
+      <label class="field"><span>Password</span><div class="pw"><input type="password" name="password" data-strength minlength="8" required autocomplete="new-password"><button type="button" class="pw-toggle" aria-label="Show password">Show</button></div><div class="strength" aria-hidden="true"><i></i></div></label>
+      <label class="field"><span>Confirm password</span><input type="password" name="confirm" required autocomplete="new-password"></label>
+      <button class="btn btn-primary btn-block" type="submit">Create account</button>
+    </form>
+    <p class="auth-alt">Already registered? <a href="login.html">Log in</a></p>
+  </div></div></section>
+</main>
+<footer class="site-footer" id="app-footer"></footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
